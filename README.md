@@ -1,5 +1,7 @@
 # 高级网页设计 · 古典文学网
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Flask + Vue 3 前后端分离的古典文学作品展示网站。
 
 开发环境 `http://localhost:5173`，生产环境 `http://localhost:8088`。
